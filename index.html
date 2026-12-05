@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>Kronberg 1389</title>
+  <link rel="icon" type="image/png" href="TemplateData/favicon.png">
+  <!-- added to a phone's home screen, the game opens without the browser's bars (an iPhone has no other full screen) -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <link rel="apple-touch-icon" href="TemplateData/favicon.png">
+  <style>
+    /* The loading screen is laid out like the game's title screen (Kronberg.UI.Menus): the town from the start of the
+       title flight, the gilt lettering at the game's own whole-number pixel scale (PixelUi.ScaleFor), the side
+       shading behind the menu, and the bar where the menu's first button will be. When the game's title has drawn,
+       this fades away over it. --s is the art-pixel scale, set from the window size by the script below. */
+    :root { --s: 3px; --ink: #16120e; --cream: #eedbb3; --cream-dim: #c9b78f; --gilt-hi: #ffe08a; --gilt: #e8b04a;
+            --gilt-lo: #a06c22; --slab: #2b1f17; --outline: #120c08; --ember: #e0603c; }
+    html, body { margin: 0; height: 100%; background: var(--ink); overflow: hidden; }
+    #unity-canvas { position: fixed; inset: 0; width: 100%; height: 100%; display: block; background: var(--ink); outline: none; }
+    #loading { position: fixed; inset: 0; overflow: hidden; color: var(--cream); opacity: 1; transition: opacity 1.1s ease;
+               font-family: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif; }
+    #loading.done { opacity: 0; pointer-events: none; }
+    #loading .bg { position: absolute; inset: 0; background: #2d4a24 url("TemplateData/loading.jpg") center / cover no-repeat; }
+    /* the title screen's shading behind its menu, measured from the game */
+    #loading .side { position: absolute; inset: 0; background: linear-gradient(to right, rgba(10, 6, 4, 0.56) 0%,
+                     rgba(10, 6, 4, 0.44) 10%, rgba(10, 6, 4, 0.33) 20%, rgba(10, 6, 4, 0.23) 30%, rgba(10, 6, 4, 0.15) 40%,
+                     rgba(10, 6, 4, 0.09) 50%, rgba(10, 6, 4, 0.02) 60%, rgba(10, 6, 4, 0) 70%); }
+    #loading .col { position: absolute; left: calc(26 * var(--s)); top: var(--top, calc(63 * var(--s))); }
+    #loading .title { display: block; width: calc(326 * var(--s)); height: calc(107 * var(--s)); image-rendering: pixelated; }
+    #loading .panel { margin-top: calc(14 * var(--s)); width: calc(150 * var(--s)); }
+    /* a slab like the game's buttons: dark outline, gilt edge, the fill in stepped gilt */
+    #loading .bar { position: relative; height: calc(8 * var(--s)); background: var(--slab);
+                    box-shadow: 0 0 0 var(--s) var(--gilt-lo), 0 0 0 calc(2 * var(--s)) var(--outline),
+                                0 calc(2 * var(--s)) 0 calc(2 * var(--s)) rgba(0, 0, 0, 0.35); }
+    #loading .fill { position: absolute; left: var(--s); top: var(--s); bottom: var(--s); width: 0;
+                     max-width: calc(100% - 2 * var(--s));
+                     background: linear-gradient(to bottom, var(--gilt-hi) 0 34%, var(--gilt) 34% 67%, var(--gilt-lo) 67% 100%);
+                     transition: width 0.3s linear; }
+    #loading .fill::after { content: ""; position: absolute; inset: 0; opacity: 0.55;
+                            background: repeating-linear-gradient(90deg, transparent 0 calc(5 * var(--s)), rgba(80, 48, 14, 0.55) calc(5 * var(--s)) calc(6 * var(--s))); }
+    #loading .status { margin-top: calc(5 * var(--s)); font-size: calc(8 * var(--s)); line-height: 1.25; letter-spacing: 0.02em;
+                       text-shadow: 0 calc(0.5 * var(--s)) 0 var(--outline), 0 0 calc(2 * var(--s)) rgba(0, 0, 0, 0.8); min-height: 1.25em; }
+    #loading .line { margin-top: calc(3 * var(--s)); font-size: calc(7 * var(--s)); font-style: italic; color: var(--cream-dim);
+                     text-shadow: 0 0 calc(2 * var(--s)) rgba(0, 0, 0, 0.9); min-height: 2.6em; max-width: calc(170 * var(--s));
+                     transition: opacity 0.6s ease; }
+    #loading .line.out { opacity: 0; }
+    #loading .retry { display: none; margin-top: calc(5 * var(--s)); padding: calc(2 * var(--s)) calc(8 * var(--s));
+                      font: inherit; font-size: calc(8 * var(--s)); color: var(--cream); cursor: pointer; border: 0;
+                      background: #6b4a30; box-shadow: 0 0 0 var(--s) var(--gilt), 0 0 0 calc(2 * var(--s)) var(--outline); }
+    #loading .retry:hover { background: #7d5839; }
+    #loading .note { position: absolute; left: calc(26 * var(--s)); right: calc(150 * var(--s)); bottom: calc(10 * var(--s));
+                     font-size: calc(6 * var(--s)); color: var(--cream-dim); text-shadow: 0 0 calc(2 * var(--s)) #000; }
+    /* the map data's credit, where the title screen has it (OpenStreetMap's licence asks for it) */
+    #loading .credit { position: absolute; right: calc(10 * var(--s)); bottom: calc(8 * var(--s)); text-align: right;
+                       font-size: calc(6 * var(--s)); line-height: 1.3; color: var(--cream-dim); text-shadow: 0 0 calc(2 * var(--s)) #000; }
+    #loading .credit a { color: inherit; text-decoration: none; }
+    #loading .credit a:hover { text-decoration: underline; }
+    #loading.error .fill { background: var(--ember); }
+    #loading.error .status { color: #ffd2c2; }
+    #loading.error .retry { display: inline-block; }
+    #loading.error .line { display: none; }
+    /* phones and tablets (the phone tier, html.phone): no page gestures under the game (pinch zoom, pull to refresh,
+       long-press menus, tap flashes), and the game held sideways */
+    html, body { overscroll-behavior: none; }
+    #unity-canvas, #loading { touch-action: none; -webkit-user-select: none; user-select: none;
+                              -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent; }
+    #turn { display: none; position: fixed; inset: 0; z-index: 20; background: var(--ink); color: var(--cream);
+            flex-direction: column; align-items: center; justify-content: center; gap: 22px; text-align: center;
+            font-family: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif; font-size: 20px; padding: 24px; }
+    #turn .phone { width: 46px; height: 82px; border: 3px solid var(--gilt); border-radius: 8px;
+                   animation: kb-turn 2.4s ease-in-out infinite; }
+    @keyframes kb-turn { 0%, 30% { transform: rotate(0deg); } 60%, 100% { transform: rotate(-90deg); } }
+    @media (orientation: portrait) { html.phone #turn { display: flex; } }
+  </style>
+</head>
+<body>
+  <canvas id="unity-canvas" tabindex="-1"></canvas>
+  <div id="turn"><div class="phone"></div><div>Turn your phone sideways to play.</div></div>
+  <div id="loading">
+    <div class="bg"></div>
+    <div class="side"></div>
+    <div class="col">
+      <img class="title" src="TemplateData/title.png" alt="Kronberg 1389. The Missing Names. Spring, the year of the battle at Eschborn.">
+      <div class="panel">
+        <div class="bar"><div class="fill" id="fill"></div></div>
+        <div class="status" id="status">Loading the game</div>
+        <div class="line" id="line"></div>
+        <button class="retry" id="retry" type="button" onclick="location.reload()">Try again</button>
+      </div>
+    </div>
+    <div class="note" id="note"></div>
+    <div class="credit">Map data <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a><br>Terrain and buildings: HVBG Hessen</div>
+  </div>
+  <script>
+    var canvas = document.querySelector("#unity-canvas");
+    var loading = document.querySelector("#loading");
+    var fillEl = document.querySelector("#fill");
+    var statusEl = document.querySelector("#status");
+    var lineEl = document.querySelector("#line");
+    var noteEl = document.querySelector("#note");
+    var params = new URLSearchParams(location.search);
+
+    // phones and tablets play the phone tier (Kronberg.Core.Tier): the coarser town, lighter settings and touch
+    // controls; ?tier=mobile or ?tier=pc in the address chooses by hand
+    function looksLikePhone() {
+      var ua = navigator.userAgent || "";
+      if (navigator.userAgentData && navigator.userAgentData.mobile) return true;
+      if (/Android|iPhone|iPad|iPod|Mobile|Silk|Kindle/i.test(ua)) return true;
+      return /Macintosh/.test(ua) && navigator.maxTouchPoints > 1;     // an iPad asks for the desktop site
+    }
+    var tierParam = (params.get("tier") || "").toLowerCase();
+    var phone = tierParam === "mobile" || tierParam === "phone" ? true
+              : tierParam === "pc" || tierParam === "desktop" ? false : looksLikePhone();
+    // iPhones and iPads (every browser there is Safari's WebKit): WebGL 2, not WebGPU (Unity's WebGPU meets WebKit
+    // bugs on iOS 26 that end the page), and the phone tier's lighter iOS settings (-ios: a tab there is ended
+    // without a word once it uses more memory than iOS allows it). ?webgpu tries WebGPU anyway, ?tier=pc the
+    // computer's game
+    function looksLikeIOS() {
+      var ua = navigator.userAgent || "";
+      return /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+    }
+    var ios = looksLikeIOS();
+    if (ios && !params.has("webgpu")) {
+      // Unity's loader takes WebGPU whenever navigator.gpu is there
+      try { Object.defineProperty(Navigator.prototype, "gpu", { get: function () { return undefined; }, configurable: true }); } catch (e) {}
+      try { if (navigator.gpu) Object.defineProperty(navigator, "gpu", { value: undefined, configurable: true }); } catch (e) {}
+    }
+    window.kbArgs = phone ? (ios ? "-mobile -ios" : "-mobile") : "";
+    // an iPhone's Safari takes only a video to full screen, so the game shows no Full button there (added to the home
+    // screen, the page opens without Safari's bars instead)
+    window.kbNoFullscreen = /iPhone|iPod/i.test(navigator.userAgent || "");
+    // a phone decodes the game's sound one clip at a time: the music and the town's three ambience loops all at once
+    // took the page about 250 MB more for a moment, as the game's scene opened
+    if (phone && window.AudioContext && AudioContext.prototype.decodeAudioData) {
+      try {
+        var decodeNow = AudioContext.prototype.decodeAudioData, decodeQueue = Promise.resolve();
+        AudioContext.prototype.decodeAudioData = function (data, ok, fail) {
+          var ctx = this;
+          var p = decodeQueue.then(function () {
+            return new Promise(function (resolve, reject) {
+              var r = decodeNow.call(ctx, data, resolve, reject);
+              if (r && r.then) r.then(resolve, reject);
+            });
+          });
+          decodeQueue = p.catch(function () {});
+          if (ok || fail) p.then(ok, fail);
+          return p;
+        };
+      } catch (e) {}
+    }
+    // an iPhone's sound at 24 kHz: a browser holds every clip it plays as raw samples at its sound's rate, and the
+    // music and the town's ambience at 48 kHz took 120 MB of the page's memory (?hifi keeps the usual rate)
+    if (ios && !params.has("hifi") && window.AudioContext) {
+      try {
+        var NativeAudio = window.AudioContext;
+        var LowAudio = function (options) {
+          var o = {};
+          if (options) for (var k in options) o[k] = options[k];
+          if (!o.sampleRate) o.sampleRate = 24000;
+          try { return new NativeAudio(o); } catch (e) { return new NativeAudio(options); }
+        };
+        LowAudio.prototype = NativeAudio.prototype;
+        window.AudioContext = LowAudio;
+        if (window.webkitAudioContext) window.webkitAudioContext = LowAudio;
+      } catch (e) {}
+    }
+    if (phone) document.documentElement.classList.add("phone");
+
+    // where the last visit got to, kept until the next one: iOS ends a page that uses too much memory without a word
+    // (Safari then says a problem occurred repeatedly), and the next visit says on its loading screen where it stopped
+    var CRUMB = "kb_crumb";
+    function readCrumb() {
+      try { return JSON.parse(localStorage.getItem(CRUMB) || "null"); } catch (e) { return null; }
+    }
+    // (the stage the page is at, the game's heap, and the game's last log line within it)
+    var crumbDone = false, crumbPhase = "opening the page", crumbLog = "", heapMB = 0;
+    function saveCrumb() {
+      try {
+        var stage = crumbPhase + (heapMB ? " (heap " + heapMB + " MB)" : "") + (crumbLog ? "; last: " + crumbLog : "");
+        localStorage.setItem(CRUMB, JSON.stringify({ stage: stage.slice(0, 200), at: Date.now(), done: crumbDone }));
+      } catch (e) {}
+    }
+    function crumb(phase) {
+      crumbPhase = String(phase);
+      crumbLog = "";
+      saveCrumb();
+    }
+    var lastVisit = readCrumb();
+    crumb("opening the page");
+    window.addEventListener("pagehide", function () {
+      crumbDone = true;
+      saveCrumb();
+    });
+    // the game's heap as it grows (a browser's memory for the game, the most of what iOS counts against the page)
+    try {
+      var growNow = WebAssembly.Memory.prototype.grow;
+      WebAssembly.Memory.prototype.grow = function (pages) {
+        var r = growNow.call(this, pages);
+        try {
+          heapMB = Math.round(this.buffer.byteLength / 1048576);
+          saveCrumb();
+        } catch (e) {}
+        return r;
+      };
+    } catch (e) {}
+    // the game's own log lines say what it is doing (the town's cells, the title, the walk)
+    var logNow = console.log;
+    console.log = function () {
+      try {
+        var s = Array.prototype.join.call(arguments, " ");
+        var k = s.indexOf("[Kronberg]");
+        if (k >= 0) {
+          crumbLog = s.slice(k + 10).replace(/^\s+|\s+$/g, "").slice(0, 100);
+          if (!heapMB && window.unityInstance && unityInstance.Module && unityInstance.Module.HEAPU8)
+            heapMB = Math.round(unityInstance.Module.HEAPU8.length / 1048576);
+          saveCrumb();
+        }
+      } catch (e) {}
+      return logNow.apply(console, arguments);
+    };
+
+    // on a computer one canvas pixel per CSS pixel unless the address asks for more (?dpr=2): a 4K-class screen at
+    // the display's own pixel ratio is three times the pixels of the desktop game's 1080p. On a phone two canvas
+    // pixels to the pixel UI's art pixel, the art pixel as large as its 512 x 288 layout allows on this screen held
+    // sideways (the game draws the 3D at a lower scale)
+    var dprParam = parseFloat(params.get("dpr"));
+    var fixedDpr = isFinite(dprParam) && dprParam > 0;
+    // a phone: the art pixel from what the browser leaves visible, not from the whole screen (Safari's bars take a
+    // sixth of an iPhone held sideways, and a canvas left that much short made the game draw its UI at half size);
+    // worked out again whenever that changes (the bars, full screen, turning the phone)
+    function phoneDpr() {
+      var vw = canvas.clientWidth || window.innerWidth, vh = canvas.clientHeight || window.innerHeight;
+      var longSide = Math.max(vw, vh), shortSide = Math.min(vw, vh);
+      var art = Math.min(longSide / 512, shortSide / 288);
+      return Math.max(0.75, Math.min(window.devicePixelRatio || 1, 2 / art));
+    }
+    var dpr = fixedDpr ? Math.min(dprParam, window.devicePixelRatio || 1) : phone ? phoneDpr() : 1;
+
+    // full screen and sideways on a phone: on the first touch (a browser lets only a touch ask for it), and from
+    // the game's pause menu (KbFullscreen)
+    window.kbFullscreen = function () {
+      var el = document.documentElement;
+      if (document.fullscreenElement || !el.requestFullscreen) return;
+      el.requestFullscreen({ navigationUI: "hide" }).then(function () {
+        if (screen.orientation && screen.orientation.lock) screen.orientation.lock("landscape").catch(function () {});
+      }).catch(function () {});
+    };
+    // the game's Full button asks for it (KbFullscreen): granted on the touch's lift, here
+    function onLift() {
+      if (!window.kbFullscreenWanted) return;
+      window.kbFullscreenWanted = false;
+      window.kbFullscreen();
+    }
+    document.addEventListener("touchend", onLift, true);
+    document.addEventListener("click", onLift, true);
+    if (phone) {
+      var firstTouch = function () {
+        canvas.removeEventListener("touchend", firstTouch);
+        loading.removeEventListener("touchend", firstTouch);
+        window.kbFullscreen();
+      };
+      canvas.addEventListener("touchend", firstTouch);
+      loading.addEventListener("touchend", firstTouch);
+    }
+
+    // the game's art-pixel scale for a window this size (PixelUi.ScaleFor), and its title column, centred
+    // vertically as the title screen centres it (Menus.OpenTitle): 215 art pixels of lettering, four buttons (no
+    // Quit in a browser) and the saved walk's line; a first visit's column is shorter and slides a little in the fade
+    function layout() {
+      var w = window.innerWidth * dpr, h = window.innerHeight * dpr;
+      var s = phone ? Math.max(1, Math.min(Math.floor(h / 288), Math.floor(w / 512)))
+                    : Math.max(1, Math.min(Math.floor((h + 80) / 360), Math.floor((w + 260) / 640)));
+      var px = s / dpr;
+      loading.style.setProperty("--s", px + "px");
+      var topArt = Math.max(8, Math.round((h / s - 215) / 2));
+      loading.style.setProperty("--top", (topArt * px) + "px");
+    }
+    layout();
+    // the visible part changed: the canvas's pixels follow (the game reads Module.devicePixelRatio as it sizes them)
+    function relayout() {
+      if (phone && !fixedDpr) {
+        var d = phoneDpr();
+        if (Math.abs(d - dpr) > 0.001) {
+          dpr = d;
+          if (typeof config !== "undefined" && config) config.devicePixelRatio = d;
+          if (window.unityInstance && unityInstance.Module) unityInstance.Module.devicePixelRatio = d;
+        }
+      }
+      layout();
+    }
+    window.addEventListener("resize", relayout);
+    if (window.visualViewport) window.visualViewport.addEventListener("resize", relayout);
+    document.addEventListener("fullscreenchange", function () { setTimeout(relayout, 60); });
+    // (and now and then: a browser's bars can settle without a word)
+    if (phone) setInterval(relayout, 1000);
+
+    var lines = [
+      "Sweeping the Kirchplatz.",
+      "Carting stones up the Hoellgasse.",
+      "Lighting the hearths in the Burgtal.",
+      "Waking the gatekeeper at the outer gate.",
+      "Counting the Heller at the Rathaus.",
+      "Rolling the casks into the press house.",
+      "Shooing the hens out of the castle yard.",
+      "Filling the Bleichweiher.",
+      "Setting out the stalls on the Schirn.",
+      "Raising the Prinzenturm, one voxel at a time."
+    ];
+    var lineAt = Math.floor(Math.random() * lines.length);
+    function nextLine() {
+      lineEl.classList.add("out");
+      setTimeout(function () {
+        lineAt = (lineAt + 1) % lines.length;
+        lineEl.textContent = lines[lineAt];
+        lineEl.classList.remove("out");
+      }, 600);
+    }
+    lineEl.textContent = lines[lineAt];
+    var lineTimer = setInterval(nextLine, 4200);
+
+    // one bar for the whole load: the game itself (the first fifth), then the town (the rest, from the game)
+    var shown = 0;
+    function setBar(f) {
+      shown = Math.max(shown, Math.min(1, f));
+      fillEl.style.width = "calc((100% - 2 * var(--s)) * " + shown.toFixed(4) + ")";
+    }
+    var crumbStep = -1;
+    window.kbBootProgress = function (f, text) {
+      setBar(0.2 + 0.8 * f);
+      if (text) statusEl.textContent = text;
+      var step = Math.floor(f * 10);
+      if (step !== crumbStep) {
+        crumbStep = step;
+        crumb("building the town, " + Math.round(f * 100) + " %");
+      }
+    };
+    window.kbBootFailed = function (text) {
+      loading.classList.add("error");
+      statusEl.textContent = text;
+      clearInterval(lineTimer);
+    };
+    var booted = false;
+    window.kbBootDone = function () {
+      booted = true;
+      crumb("playing (the title or the walk)");
+      setBar(1);
+      clearInterval(lineTimer);
+      loading.classList.add("done");
+      setTimeout(function () { loading.style.display = "none"; }, 1300);
+      canvas.focus();
+    };
+
+    var config = {
+      devicePixelRatio: dpr,
+      dataUrl: "Build/Web.data.unityweb",
+      frameworkUrl: "Build/Web.framework.js.unityweb",
+      codeUrl: "Build/Web.wasm.unityweb",
+      streamingAssetsUrl: "StreamingAssets",
+      companyName: "Kronberg1389",
+      productName: "Kronberg 1389",
+      productVersion: "1.0",
+      // Unity's own handler meets any error on the page with a blocking alert(), which freezes the game (a phone's
+      // refused pointer lock did): logged instead, shown on the loading screen only while the game is loading
+      errorHandler: function (message, filename, lineno) {
+        console.warn("[Kronberg page] " + message + (filename ? " (" + filename + ":" + lineno + ")" : ""));
+        if (!booted && !/chrome-extension:|moz-extension:|MetaMask|pointer ?lock/i.test(String(message))) window.kbBootFailed(String(message));
+        return true;
+      },
+      showBanner: function (msg, type) {
+        console.log("[banner " + type + "] " + msg);
+        // browser extensions (wallets and the like) throw their own errors into every page: not the game's
+        if (type === "error" && !/chrome-extension:|moz-extension:|MetaMask/i.test(String(msg))) window.kbBootFailed(String(msg));
+      },
+    };
+    if (lastVisit && !lastVisit.done && lastVisit.stage && Date.now() - lastVisit.at < 6 * 3600 * 1000) {
+      noteEl.textContent = "Last time the game stopped while: " + lastVisit.stage;
+    } else if (ios) {
+      noteEl.textContent = "On iPhone and iPad the game runs on WebGL 2 with lighter settings.";
+    } else if (!navigator.gpu) {
+      noteEl.textContent = "This browser has no WebGPU, so the game runs on WebGL 2: no fire smoke and no boot prints in the snow.";
+    }
+    var script = document.createElement("script");
+    script.src = "Build/Web.loader.js";
+    script.onload = function () {
+      var loadStep = -1;
+      createUnityInstance(canvas, config, function (progress) {
+        setBar(0.2 * progress);
+        statusEl.textContent = "Loading the game  " + Math.floor(100 * progress) + " %";
+        var step = Math.floor(progress * 4);
+        if (step !== loadStep) {
+          loadStep = step;
+          crumb("loading the game, " + Math.floor(100 * progress) + " %");
+        }
+      }).then(function (instance) {
+        window.unityInstance = instance;
+        crumb("starting the game");
+      }).catch(function (message) {
+        console.error(message);
+        if (!/chrome-extension:|moz-extension:|MetaMask/i.test(String(message))) window.kbBootFailed(String(message));
+      });
+    };
+    script.onerror = function () { window.kbBootFailed("The game's files could not be loaded."); };
+    document.body.appendChild(script);
+  </script>
+</body>
+</html>

@@ -1,0 +1,2221 @@
+{
+    "version": 1,
+    "entries": 8001,
+    "quads": 2685478,
+    "collisionQuads": 1882821,
+    "rawBytes": 156015296,
+    "packedBytes": 40629557,
+    "cookingOptions": 16,
+    "cells": [
+        {
+            "file": "c0_-3.bin",
+            "cx": 0,
+            "cz": -3,
+            "bytes": 1032075,
+            "rawBytes": 3565656,
+            "renders": 86,
+            "collisions": 86,
+            "quads": 63232
+        },
+        {
+            "file": "c0_-2.bin",
+            "cx": 0,
+            "cz": -2,
+            "bytes": 1023718,
+            "rawBytes": 3630016,
+            "renders": 129,
+            "collisions": 129,
+            "quads": 62267
+        },
+        {
+            "file": "c-1_-1.bin",
+            "cx": -1,
+            "cz": -1,
+            "bytes": 960494,
+            "rawBytes": 3551534,
+            "renders": 94,
+            "collisions": 94,
+            "quads": 59285
+        },
+        {
+            "file": "c1_-2.bin",
+            "cx": 1,
+            "cz": -2,
+            "bytes": 944820,
+            "rawBytes": 3459732,
+            "renders": 152,
+            "collisions": 152,
+            "quads": 59122
+        },
+        {
+            "file": "c2_-4.bin",
+            "cx": 2,
+            "cz": -4,
+            "bytes": 871003,
+            "rawBytes": 3044028,
+            "renders": 82,
+            "collisions": 82,
+            "quads": 53650
+        },
+        {
+            "file": "c1_-4.bin",
+            "cx": 1,
+            "cz": -4,
+            "bytes": 859974,
+            "rawBytes": 3039876,
+            "renders": 82,
+            "collisions": 82,
+            "quads": 53625
+        },
+        {
+            "file": "c-2_-2.bin",
+            "cx": -2,
+            "cz": -2,
+            "bytes": 844699,
+            "rawBytes": 3035736,
+            "renders": 78,
+            "collisions": 78,
+            "quads": 52855
+        },
+        {
+            "file": "c-1_-3.bin",
+            "cx": -1,
+            "cz": -3,
+            "bytes": 801550,
+            "rawBytes": 2822874,
+            "renders": 88,
+            "collisions": 88,
+            "quads": 49512
+        },
+        {
+            "file": "c-2_-3.bin",
+            "cx": -2,
+            "cz": -3,
+            "bytes": 788125,
+            "rawBytes": 2752348,
+            "renders": 80,
+            "collisions": 80,
+            "quads": 48590
+        },
+        {
+            "file": "c0_-4.bin",
+            "cx": 0,
+            "cz": -4,
+            "bytes": 775420,
+            "rawBytes": 2786178,
+            "renders": 78,
+            "collisions": 78,
+            "quads": 48526
+        },
+        {
+            "file": "c-1_-2.bin",
+            "cx": -1,
+            "cz": -2,
+            "bytes": 725421,
+            "rawBytes": 2526896,
+            "renders": 76,
+            "collisions": 76,
+            "quads": 44146
+        },
+        {
+            "file": "c1_-3.bin",
+            "cx": 1,
+            "cz": -3,
+            "bytes": 714337,
+            "rawBytes": 2575468,
+            "renders": 98,
+            "collisions": 98,
+            "quads": 43272
+        },
+        {
+            "file": "c-1_-4.bin",
+            "cx": -1,
+            "cz": -4,
+            "bytes": 712502,
+            "rawBytes": 2413712,
+            "renders": 74,
+            "collisions": 74,
+            "quads": 43232
+        },
+        {
+            "file": "c2_-2.bin",
+            "cx": 2,
+            "cz": -2,
+            "bytes": 675243,
+            "rawBytes": 2376258,
+            "renders": 69,
+            "collisions": 69,
+            "quads": 41599
+        },
+        {
+            "file": "c1_-1.bin",
+            "cx": 1,
+            "cz": -1,
+            "bytes": 640753,
+            "rawBytes": 2410110,
+            "renders": 73,
+            "collisions": 73,
+            "quads": 41316
+        },
+        {
+            "file": "c0_-1.bin",
+            "cx": 0,
+            "cz": -1,
+            "bytes": 576892,
+            "rawBytes": 2239562,
+            "renders": 88,
+            "collisions": 88,
+            "quads": 37649
+        },
+        {
+            "file": "c0_0.bin",
+            "cx": 0,
+            "cz": 0,
+            "bytes": 576796,
+            "rawBytes": 2361788,
+            "renders": 72,
+            "collisions": 72,
+            "quads": 38895
+        },
+        {
+            "file": "c3_-4.bin",
+            "cx": 3,
+            "cz": -4,
+            "bytes": 543256,
+            "rawBytes": 1948958,
+            "renders": 65,
+            "collisions": 65,
+            "quads": 33957
+        },
+        {
+            "file": "c-1_0.bin",
+            "cx": -1,
+            "cz": 0,
+            "bytes": 534244,
+            "rawBytes": 2209056,
+            "renders": 61,
+            "collisions": 61,
+            "quads": 36379
+        },
+        {
+            "file": "c2_-3.bin",
+            "cx": 2,
+            "cz": -3,
+            "bytes": 522129,
+            "rawBytes": 1887730,
+            "renders": 68,
+            "collisions": 68,
+            "quads": 32364
+        },
+        {
+            "file": "c5_-3.bin",
+            "cx": 5,
+            "cz": -3,
+            "bytes": 515581,
+            "rawBytes": 1878864,
+            "renders": 63,
+            "collisions": 63,
+            "quads": 33893
+        },
+        {
+            "file": "c2_-5.bin",
+            "cx": 2,
+            "cz": -5,
+            "bytes": 500650,
+            "rawBytes": 1750130,
+            "renders": 56,
+            "collisions": 56,
+            "quads": 30783
+        },
+        {
+            "file": "c2_-1.bin",
+            "cx": 2,
+            "cz": -1,
+            "bytes": 495448,
+            "rawBytes": 1813658,
+            "renders": 57,
+            "collisions": 57,
+            "quads": 32069
+        },
+        {
+            "file": "c1_-5.bin",
+            "cx": 1,
+            "cz": -5,
+            "bytes": 463541,
+            "rawBytes": 1708874,
+            "renders": 54,
+            "collisions": 54,
+            "quads": 30031
+        },
+        {
+            "file": "c4_-3.bin",
+            "cx": 4,
+            "cz": -3,
+            "bytes": 462860,
+            "rawBytes": 1785796,
+            "renders": 62,
+            "collisions": 62,
+            "quads": 32552
+        },
+        {
+            "file": "c-2_-4.bin",
+            "cx": -2,
+            "cz": -4,
+            "bytes": 450556,
+            "rawBytes": 1444186,
+            "renders": 42,
+            "collisions": 42,
+            "quads": 25923
+        },
+        {
+            "file": "c3_-1.bin",
+            "cx": 3,
+            "cz": -1,
+            "bytes": 445907,
+            "rawBytes": 1732332,
+            "renders": 46,
+            "collisions": 46,
+            "quads": 30420
+        },
+        {
+            "file": "c3_-3.bin",
+            "cx": 3,
+            "cz": -3,
+            "bytes": 417859,
+            "rawBytes": 1539714,
+            "renders": 57,
+            "collisions": 57,
+            "quads": 27181
+        },
+        {
+            "file": "c5_-4.bin",
+            "cx": 5,
+            "cz": -4,
+            "bytes": 414742,
+            "rawBytes": 1567756,
+            "renders": 69,
+            "collisions": 69,
+            "quads": 28128
+        },
+        {
+            "file": "c5_-6.bin",
+            "cx": 5,
+            "cz": -6,
+            "bytes": 361657,
+            "rawBytes": 1369910,
+            "renders": 37,
+            "collisions": 37,
+            "quads": 24040
+        },
+        {
+            "file": "c3_-2.bin",
+            "cx": 3,
+            "cz": -2,
+            "bytes": 361559,
+            "rawBytes": 1337356,
+            "renders": 39,
+            "collisions": 39,
+            "quads": 23397
+        },
+        {
+            "file": "c2_-6.bin",
+            "cx": 2,
+            "cz": -6,
+            "bytes": 344176,
+            "rawBytes": 1293810,
+            "renders": 42,
+            "collisions": 42,
+            "quads": 22059
+        },
+        {
+            "file": "c5_-5.bin",
+            "cx": 5,
+            "cz": -5,
+            "bytes": 340342,
+            "rawBytes": 1299734,
+            "renders": 60,
+            "collisions": 60,
+            "quads": 23332
+        },
+        {
+            "file": "c4_-5.bin",
+            "cx": 4,
+            "cz": -5,
+            "bytes": 313064,
+            "rawBytes": 1209970,
+            "renders": 45,
+            "collisions": 45,
+            "quads": 20682
+        },
+        {
+            "file": "c4_-2.bin",
+            "cx": 4,
+            "cz": -2,
+            "bytes": 302140,
+            "rawBytes": 1237486,
+            "renders": 31,
+            "collisions": 31,
+            "quads": 21139
+        },
+        {
+            "file": "c2_4.bin",
+            "cx": 2,
+            "cz": 4,
+            "bytes": 290490,
+            "rawBytes": 1172748,
+            "renders": 30,
+            "collisions": 30,
+            "quads": 19986
+        },
+        {
+            "file": "c-3_-1.bin",
+            "cx": -3,
+            "cz": -1,
+            "bytes": 287364,
+            "rawBytes": 932908,
+            "renders": 23,
+            "collisions": 23,
+            "quads": 17171
+        },
+        {
+            "file": "c3_-5.bin",
+            "cx": 3,
+            "cz": -5,
+            "bytes": 284075,
+            "rawBytes": 1115058,
+            "renders": 40,
+            "collisions": 40,
+            "quads": 19319
+        },
+        {
+            "file": "c-4_-5.bin",
+            "cx": -4,
+            "cz": -5,
+            "bytes": 278662,
+            "rawBytes": 919760,
+            "renders": 22,
+            "collisions": 22,
+            "quads": 16858
+        },
+        {
+            "file": "c0_-5.bin",
+            "cx": 0,
+            "cz": -5,
+            "bytes": 275815,
+            "rawBytes": 1110416,
+            "renders": 30,
+            "collisions": 30,
+            "quads": 19190
+        },
+        {
+            "file": "c2_3.bin",
+            "cx": 2,
+            "cz": 3,
+            "bytes": 274630,
+            "rawBytes": 1091056,
+            "renders": 30,
+            "collisions": 30,
+            "quads": 18816
+        },
+        {
+            "file": "c4_-6.bin",
+            "cx": 4,
+            "cz": -6,
+            "bytes": 274008,
+            "rawBytes": 1124562,
+            "renders": 42,
+            "collisions": 42,
+            "quads": 19674
+        },
+        {
+            "file": "c-3_-3.bin",
+            "cx": -3,
+            "cz": -3,
+            "bytes": 254671,
+            "rawBytes": 843110,
+            "renders": 21,
+            "collisions": 21,
+            "quads": 15270
+        },
+        {
+            "file": "c-4_-4.bin",
+            "cx": -4,
+            "cz": -4,
+            "bytes": 236948,
+            "rawBytes": 799782,
+            "renders": 18,
+            "collisions": 18,
+            "quads": 14244
+        },
+        {
+            "file": "c2_0.bin",
+            "cx": 2,
+            "cz": 0,
+            "bytes": 230255,
+            "rawBytes": 899340,
+            "renders": 23,
+            "collisions": 23,
+            "quads": 15486
+        },
+        {
+            "file": "c-4_0.bin",
+            "cx": -4,
+            "cz": 0,
+            "bytes": 229312,
+            "rawBytes": 774968,
+            "renders": 16,
+            "collisions": 16,
+            "quads": 14332
+        },
+        {
+            "file": "c5_-7.bin",
+            "cx": 5,
+            "cz": -7,
+            "bytes": 224280,
+            "rawBytes": 762352,
+            "renders": 18,
+            "collisions": 18,
+            "quads": 13662
+        },
+        {
+            "file": "c-5_0.bin",
+            "cx": -5,
+            "cz": 0,
+            "bytes": 219544,
+            "rawBytes": 731422,
+            "renders": 17,
+            "collisions": 17,
+            "quads": 13158
+        },
+        {
+            "file": "c8_0.bin",
+            "cx": 8,
+            "cz": 0,
+            "bytes": 218959,
+            "rawBytes": 726392,
+            "renders": 14,
+            "collisions": 14,
+            "quads": 13099
+        },
+        {
+            "file": "c-1_1.bin",
+            "cx": -1,
+            "cz": 1,
+            "bytes": 218264,
+            "rawBytes": 869052,
+            "renders": 21,
+            "collisions": 21,
+            "quads": 14953
+        },
+        {
+            "file": "c3_13.bin",
+            "cx": 3,
+            "cz": 13,
+            "bytes": 218129,
+            "rawBytes": 845036,
+            "renders": 38,
+            "collisions": 38,
+            "quads": 14276
+        },
+        {
+            "file": "c-2_-1.bin",
+            "cx": -2,
+            "cz": -1,
+            "bytes": 215562,
+            "rawBytes": 1015194,
+            "renders": 28,
+            "collisions": 28,
+            "quads": 17231
+        },
+        {
+            "file": "c2_2.bin",
+            "cx": 2,
+            "cz": 2,
+            "bytes": 214818,
+            "rawBytes": 856900,
+            "renders": 25,
+            "collisions": 25,
+            "quads": 14721
+        },
+        {
+            "file": "c-2_3.bin",
+            "cx": -2,
+            "cz": 3,
+            "bytes": 214195,
+            "rawBytes": 715622,
+            "renders": 21,
+            "collisions": 21,
+            "quads": 12926
+        },
+        {
+            "file": "c-4_-6.bin",
+            "cx": -4,
+            "cz": -6,
+            "bytes": 214019,
+            "rawBytes": 695230,
+            "renders": 24,
+            "collisions": 24,
+            "quads": 12643
+        },
+        {
+            "file": "c4_13.bin",
+            "cx": 4,
+            "cz": 13,
+            "bytes": 208285,
+            "rawBytes": 881004,
+            "renders": 28,
+            "collisions": 28,
+            "quads": 14925
+        },
+        {
+            "file": "c-1_3.bin",
+            "cx": -1,
+            "cz": 3,
+            "bytes": 205240,
+            "rawBytes": 664252,
+            "renders": 18,
+            "collisions": 18,
+            "quads": 11934
+        },
+        {
+            "file": "c-4_2.bin",
+            "cx": -4,
+            "cz": 2,
+            "bytes": 203503,
+            "rawBytes": 691200,
+            "renders": 14,
+            "collisions": 14,
+            "quads": 12702
+        },
+        {
+            "file": "c0_2.bin",
+            "cx": 0,
+            "cz": 2,
+            "bytes": 203303,
+            "rawBytes": 722312,
+            "renders": 14,
+            "collisions": 14,
+            "quads": 12876
+        },
+        {
+            "file": "c-5_3.bin",
+            "cx": -5,
+            "cz": 3,
+            "bytes": 201009,
+            "rawBytes": 695410,
+            "renders": 12,
+            "collisions": 12,
+            "quads": 12931
+        },
+        {
+            "file": "c3_-6.bin",
+            "cx": 3,
+            "cz": -6,
+            "bytes": 199499,
+            "rawBytes": 827562,
+            "renders": 40,
+            "collisions": 40,
+            "quads": 13919
+        },
+        {
+            "file": "c-2_2.bin",
+            "cx": -2,
+            "cz": 2,
+            "bytes": 190137,
+            "rawBytes": 649414,
+            "renders": 16,
+            "collisions": 16,
+            "quads": 11818
+        },
+        {
+            "file": "c-5_4.bin",
+            "cx": -5,
+            "cz": 4,
+            "bytes": 188301,
+            "rawBytes": 651642,
+            "renders": 9,
+            "collisions": 9,
+            "quads": 11621
+        },
+        {
+            "file": "c1_3.bin",
+            "cx": 1,
+            "cz": 3,
+            "bytes": 188141,
+            "rawBytes": 645910,
+            "renders": 20,
+            "collisions": 20,
+            "quads": 11468
+        },
+        {
+            "file": "c1_4.bin",
+            "cx": 1,
+            "cz": 4,
+            "bytes": 186759,
+            "rawBytes": 677088,
+            "renders": 20,
+            "collisions": 20,
+            "quads": 11513
+        },
+        {
+            "file": "c-6_4.bin",
+            "cx": -6,
+            "cz": 4,
+            "bytes": 177375,
+            "rawBytes": 587002,
+            "renders": 17,
+            "collisions": 17,
+            "quads": 10546
+        },
+        {
+            "file": "c4_-1.bin",
+            "cx": 4,
+            "cz": -1,
+            "bytes": 176217,
+            "rawBytes": 1033272,
+            "renders": 22,
+            "collisions": 22,
+            "quads": 16651
+        },
+        {
+            "file": "c-3_4.bin",
+            "cx": -3,
+            "cz": 4,
+            "bytes": 175958,
+            "rawBytes": 626804,
+            "renders": 12,
+            "collisions": 12,
+            "quads": 11521
+        },
+        {
+            "file": "c1_-6.bin",
+            "cx": 1,
+            "cz": -6,
+            "bytes": 171197,
+            "rawBytes": 641126,
+            "renders": 24,
+            "collisions": 24,
+            "quads": 10798
+        },
+        {
+            "file": "c2_1.bin",
+            "cx": 2,
+            "cz": 1,
+            "bytes": 167666,
+            "rawBytes": 672130,
+            "renders": 22,
+            "collisions": 22,
+            "quads": 11828
+        },
+        {
+            "file": "c7_1.bin",
+            "cx": 7,
+            "cz": 1,
+            "bytes": 164891,
+            "rawBytes": 589314,
+            "renders": 16,
+            "collisions": 16,
+            "quads": 10591
+        },
+        {
+            "file": "c1_6.bin",
+            "cx": 1,
+            "cz": 6,
+            "bytes": 162760,
+            "rawBytes": 642908,
+            "renders": 12,
+            "collisions": 12,
+            "quads": 11809
+        },
+        {
+            "file": "c-3_-7.bin",
+            "cx": -3,
+            "cz": -7,
+            "bytes": 162442,
+            "rawBytes": 535638,
+            "renders": 12,
+            "collisions": 12,
+            "quads": 9821
+        },
+        {
+            "file": "c7_-2.bin",
+            "cx": 7,
+            "cz": -2,
+            "bytes": 157370,
+            "rawBytes": 541230,
+            "renders": 14,
+            "collisions": 14,
+            "quads": 9944
+        },
+        {
+            "file": "c5_-2.bin",
+            "cx": 5,
+            "cz": -2,
+            "bytes": 156096,
+            "rawBytes": 791694,
+            "renders": 23,
+            "collisions": 23,
+            "quads": 12829
+        },
+        {
+            "file": "c1_2.bin",
+            "cx": 1,
+            "cz": 2,
+            "bytes": 154353,
+            "rawBytes": 512558,
+            "renders": 11,
+            "collisions": 11,
+            "quads": 9121
+        },
+        {
+            "file": "c-4_3.bin",
+            "cx": -4,
+            "cz": 3,
+            "bytes": 154266,
+            "rawBytes": 491796,
+            "renders": 10,
+            "collisions": 10,
+            "quads": 8562
+        },
+        {
+            "file": "c2_7.bin",
+            "cx": 2,
+            "cz": 7,
+            "bytes": 153471,
+            "rawBytes": 628816,
+            "renders": 22,
+            "collisions": 22,
+            "quads": 10156
+        },
+        {
+            "file": "c2_5.bin",
+            "cx": 2,
+            "cz": 5,
+            "bytes": 153456,
+            "rawBytes": 754226,
+            "renders": 20,
+            "collisions": 20,
+            "quads": 12235
+        },
+        {
+            "file": "c-3_-4.bin",
+            "cx": -3,
+            "cz": -4,
+            "bytes": 152686,
+            "rawBytes": 511670,
+            "renders": 10,
+            "collisions": 10,
+            "quads": 9318
+        },
+        {
+            "file": "c8_1.bin",
+            "cx": 8,
+            "cz": 1,
+            "bytes": 147297,
+            "rawBytes": 498532,
+            "renders": 11,
+            "collisions": 11,
+            "quads": 9083
+        },
+        {
+            "file": "c4_-4.bin",
+            "cx": 4,
+            "cz": -4,
+            "bytes": 145831,
+            "rawBytes": 642790,
+            "renders": 31,
+            "collisions": 31,
+            "quads": 10379
+        },
+        {
+            "file": "c3_0.bin",
+            "cx": 3,
+            "cz": 0,
+            "bytes": 145767,
+            "rawBytes": 749750,
+            "renders": 17,
+            "collisions": 17,
+            "quads": 12065
+        },
+        {
+            "file": "c0_1.bin",
+            "cx": 0,
+            "cz": 1,
+            "bytes": 145535,
+            "rawBytes": 623090,
+            "renders": 18,
+            "collisions": 18,
+            "quads": 10408
+        },
+        {
+            "file": "c-3_-2.bin",
+            "cx": -3,
+            "cz": -2,
+            "bytes": 141700,
+            "rawBytes": 472064,
+            "renders": 10,
+            "collisions": 10,
+            "quads": 8686
+        },
+        {
+            "file": "c1_0.bin",
+            "cx": 1,
+            "cz": 0,
+            "bytes": 140536,
+            "rawBytes": 686516,
+            "renders": 15,
+            "collisions": 15,
+            "quads": 11431
+        },
+        {
+            "file": "c1_-7.bin",
+            "cx": 1,
+            "cz": -7,
+            "bytes": 138240,
+            "rawBytes": 483670,
+            "renders": 13,
+            "collisions": 13,
+            "quads": 9124
+        },
+        {
+            "file": "c-2_0.bin",
+            "cx": -2,
+            "cz": 0,
+            "bytes": 135113,
+            "rawBytes": 723722,
+            "renders": 19,
+            "collisions": 19,
+            "quads": 11602
+        },
+        {
+            "file": "c-3_-6.bin",
+            "cx": -3,
+            "cz": -6,
+            "bytes": 133622,
+            "rawBytes": 434910,
+            "renders": 10,
+            "collisions": 10,
+            "quads": 7946
+        },
+        {
+            "file": "c-4_-3.bin",
+            "cx": -4,
+            "cz": -3,
+            "bytes": 131214,
+            "rawBytes": 447638,
+            "renders": 10,
+            "collisions": 10,
+            "quads": 7897
+        },
+        {
+            "file": "c-1_2.bin",
+            "cx": -1,
+            "cz": 2,
+            "bytes": 130707,
+            "rawBytes": 433784,
+            "renders": 11,
+            "collisions": 11,
+            "quads": 7763
+        },
+        {
+            "file": "c-3_3.bin",
+            "cx": -3,
+            "cz": 3,
+            "bytes": 125642,
+            "rawBytes": 411434,
+            "renders": 13,
+            "collisions": 13,
+            "quads": 7214
+        },
+        {
+            "file": "c7_0.bin",
+            "cx": 7,
+            "cz": 0,
+            "bytes": 124555,
+            "rawBytes": 572164,
+            "renders": 21,
+            "collisions": 21,
+            "quads": 9604
+        },
+        {
+            "file": "c4_14.bin",
+            "cx": 4,
+            "cz": 14,
+            "bytes": 123539,
+            "rawBytes": 541372,
+            "renders": 17,
+            "collisions": 17,
+            "quads": 8900
+        },
+        {
+            "file": "c3_-7.bin",
+            "cx": 3,
+            "cz": -7,
+            "bytes": 118356,
+            "rawBytes": 510614,
+            "renders": 15,
+            "collisions": 15,
+            "quads": 8828
+        },
+        {
+            "file": "c2_6.bin",
+            "cx": 2,
+            "cz": 6,
+            "bytes": 114195,
+            "rawBytes": 579810,
+            "renders": 17,
+            "collisions": 17,
+            "quads": 9290
+        },
+        {
+            "file": "c7_-3.bin",
+            "cx": 7,
+            "cz": -3,
+            "bytes": 113958,
+            "rawBytes": 411098,
+            "renders": 8,
+            "collisions": 8,
+            "quads": 7703
+        },
+        {
+            "file": "c5_6.bin",
+            "cx": 5,
+            "cz": 6,
+            "bytes": 111834,
+            "rawBytes": 509282,
+            "renders": 21,
+            "collisions": 21,
+            "quads": 8310
+        },
+        {
+            "file": "c1_1.bin",
+            "cx": 1,
+            "cz": 1,
+            "bytes": 110790,
+            "rawBytes": 411378,
+            "renders": 15,
+            "collisions": 15,
+            "quads": 7150
+        },
+        {
+            "file": "c9_1.bin",
+            "cx": 9,
+            "cz": 1,
+            "bytes": 109208,
+            "rawBytes": 376674,
+            "renders": 9,
+            "collisions": 9,
+            "quads": 6864
+        },
+        {
+            "file": "c3_11.bin",
+            "cx": 3,
+            "cz": 11,
+            "bytes": 108712,
+            "rawBytes": 613766,
+            "renders": 16,
+            "collisions": 16,
+            "quads": 9808
+        },
+        {
+            "file": "c6_1.bin",
+            "cx": 6,
+            "cz": 1,
+            "bytes": 108295,
+            "rawBytes": 610398,
+            "renders": 16,
+            "collisions": 16,
+            "quads": 9699
+        },
+        {
+            "file": "c-1_-5.bin",
+            "cx": -1,
+            "cz": -5,
+            "bytes": 108180,
+            "rawBytes": 351244,
+            "renders": 9,
+            "collisions": 9,
+            "quads": 6369
+        },
+        {
+            "file": "c0_3.bin",
+            "cx": 0,
+            "cz": 3,
+            "bytes": 107329,
+            "rawBytes": 377574,
+            "renders": 9,
+            "collisions": 9,
+            "quads": 6960
+        },
+        {
+            "file": "c6_-2.bin",
+            "cx": 6,
+            "cz": -2,
+            "bytes": 107215,
+            "rawBytes": 403564,
+            "renders": 18,
+            "collisions": 18,
+            "quads": 6927
+        },
+        {
+            "file": "c5_-1.bin",
+            "cx": 5,
+            "cz": -1,
+            "bytes": 105375,
+            "rawBytes": 664008,
+            "renders": 16,
+            "collisions": 16,
+            "quads": 10370
+        },
+        {
+            "file": "c2_-7.bin",
+            "cx": 2,
+            "cz": -7,
+            "bytes": 102841,
+            "rawBytes": 359154,
+            "renders": 7,
+            "collisions": 7,
+            "quads": 6455
+        },
+        {
+            "file": "c-3_1.bin",
+            "cx": -3,
+            "cz": 1,
+            "bytes": 101915,
+            "rawBytes": 348170,
+            "renders": 9,
+            "collisions": 9,
+            "quads": 6317
+        },
+        {
+            "file": "c4_9.bin",
+            "cx": 4,
+            "cz": 9,
+            "bytes": 101494,
+            "rawBytes": 545498,
+            "renders": 17,
+            "collisions": 17,
+            "quads": 8452
+        },
+        {
+            "file": "c-5_1.bin",
+            "cx": -5,
+            "cz": 1,
+            "bytes": 98237,
+            "rawBytes": 341472,
+            "renders": 5,
+            "collisions": 5,
+            "quads": 5888
+        },
+        {
+            "file": "c-5_-4.bin",
+            "cx": -5,
+            "cz": -4,
+            "bytes": 97929,
+            "rawBytes": 328354,
+            "renders": 11,
+            "collisions": 11,
+            "quads": 6227
+        },
+        {
+            "file": "c5_7.bin",
+            "cx": 5,
+            "cz": 7,
+            "bytes": 97754,
+            "rawBytes": 441932,
+            "renders": 20,
+            "collisions": 20,
+            "quads": 7404
+        },
+        {
+            "file": "c-3_2.bin",
+            "cx": -3,
+            "cz": 2,
+            "bytes": 96268,
+            "rawBytes": 312858,
+            "renders": 8,
+            "collisions": 8,
+            "quads": 5624
+        },
+        {
+            "file": "c-4_-1.bin",
+            "cx": -4,
+            "cz": -1,
+            "bytes": 96213,
+            "rawBytes": 303122,
+            "renders": 9,
+            "collisions": 9,
+            "quads": 5439
+        },
+        {
+            "file": "c9_0.bin",
+            "cx": 9,
+            "cz": 0,
+            "bytes": 95358,
+            "rawBytes": 323510,
+            "renders": 7,
+            "collisions": 7,
+            "quads": 5898
+        },
+        {
+            "file": "c7_7.bin",
+            "cx": 7,
+            "cz": 7,
+            "bytes": 95139,
+            "rawBytes": 328054,
+            "renders": 9,
+            "collisions": 9,
+            "quads": 5996
+        },
+        {
+            "file": "c1_7.bin",
+            "cx": 1,
+            "cz": 7,
+            "bytes": 95101,
+            "rawBytes": 318006,
+            "renders": 8,
+            "collisions": 8,
+            "quads": 5499
+        },
+        {
+            "file": "c-3_0.bin",
+            "cx": -3,
+            "cz": 0,
+            "bytes": 93871,
+            "rawBytes": 316734,
+            "renders": 7,
+            "collisions": 7,
+            "quads": 5889
+        },
+        {
+            "file": "c6_-3.bin",
+            "cx": 6,
+            "cz": -3,
+            "bytes": 93738,
+            "rawBytes": 325632,
+            "renders": 8,
+            "collisions": 8,
+            "quads": 5989
+        },
+        {
+            "file": "c8_-3.bin",
+            "cx": 8,
+            "cz": -3,
+            "bytes": 93613,
+            "rawBytes": 327164,
+            "renders": 6,
+            "collisions": 6,
+            "quads": 6123
+        },
+        {
+            "file": "c3_10.bin",
+            "cx": 3,
+            "cz": 10,
+            "bytes": 93351,
+            "rawBytes": 518088,
+            "renders": 16,
+            "collisions": 16,
+            "quads": 8122
+        },
+        {
+            "file": "c8_-1.bin",
+            "cx": 8,
+            "cz": -1,
+            "bytes": 93166,
+            "rawBytes": 306572,
+            "renders": 7,
+            "collisions": 7,
+            "quads": 5620
+        },
+        {
+            "file": "c6_2.bin",
+            "cx": 6,
+            "cz": 2,
+            "bytes": 91750,
+            "rawBytes": 503592,
+            "renders": 16,
+            "collisions": 16,
+            "quads": 7865
+        },
+        {
+            "file": "c7_3.bin",
+            "cx": 7,
+            "cz": 3,
+            "bytes": 91473,
+            "rawBytes": 383344,
+            "renders": 11,
+            "collisions": 11,
+            "quads": 6428
+        },
+        {
+            "file": "c-2_1.bin",
+            "cx": -2,
+            "cz": 1,
+            "bytes": 89944,
+            "rawBytes": 393784,
+            "renders": 12,
+            "collisions": 12,
+            "quads": 6412
+        },
+        {
+            "file": "c-5_-3.bin",
+            "cx": -5,
+            "cz": -3,
+            "bytes": 89479,
+            "rawBytes": 287244,
+            "renders": 5,
+            "collisions": 5,
+            "quads": 5192
+        },
+        {
+            "file": "c4_3.bin",
+            "cx": 4,
+            "cz": 3,
+            "bytes": 88052,
+            "rawBytes": 502242,
+            "renders": 16,
+            "collisions": 16,
+            "quads": 7810
+        },
+        {
+            "file": "c3_5.bin",
+            "cx": 3,
+            "cz": 5,
+            "bytes": 87501,
+            "rawBytes": 477916,
+            "renders": 17,
+            "collisions": 17,
+            "quads": 7409
+        },
+        {
+            "file": "c3_9.bin",
+            "cx": 3,
+            "cz": 9,
+            "bytes": 87168,
+            "rawBytes": 463916,
+            "renders": 16,
+            "collisions": 16,
+            "quads": 7248
+        },
+        {
+            "file": "c4_-7.bin",
+            "cx": 4,
+            "cz": -7,
+            "bytes": 85487,
+            "rawBytes": 408764,
+            "renders": 10,
+            "collisions": 10,
+            "quads": 6673
+        },
+        {
+            "file": "c8_-2.bin",
+            "cx": 8,
+            "cz": -2,
+            "bytes": 85422,
+            "rawBytes": 299604,
+            "renders": 8,
+            "collisions": 8,
+            "quads": 5561
+        },
+        {
+            "file": "c-2_4.bin",
+            "cx": -2,
+            "cz": 4,
+            "bytes": 85038,
+            "rawBytes": 280692,
+            "renders": 6,
+            "collisions": 6,
+            "quads": 5148
+        },
+        {
+            "file": "c0_4.bin",
+            "cx": 0,
+            "cz": 4,
+            "bytes": 83965,
+            "rawBytes": 280098,
+            "renders": 5,
+            "collisions": 5,
+            "quads": 5027
+        },
+        {
+            "file": "c5_5.bin",
+            "cx": 5,
+            "cz": 5,
+            "bytes": 83316,
+            "rawBytes": 451526,
+            "renders": 16,
+            "collisions": 16,
+            "quads": 7013
+        },
+        {
+            "file": "c3_3.bin",
+            "cx": 3,
+            "cz": 3,
+            "bytes": 83230,
+            "rawBytes": 463776,
+            "renders": 16,
+            "collisions": 16,
+            "quads": 7210
+        },
+        {
+            "file": "c3_14.bin",
+            "cx": 3,
+            "cz": 14,
+            "bytes": 83168,
+            "rawBytes": 440296,
+            "renders": 15,
+            "collisions": 15,
+            "quads": 7018
+        },
+        {
+            "file": "c4_8.bin",
+            "cx": 4,
+            "cz": 8,
+            "bytes": 81885,
+            "rawBytes": 417650,
+            "renders": 20,
+            "collisions": 20,
+            "quads": 6469
+        },
+        {
+            "file": "c5_8.bin",
+            "cx": 5,
+            "cz": 8,
+            "bytes": 81873,
+            "rawBytes": 440114,
+            "renders": 17,
+            "collisions": 17,
+            "quads": 6851
+        },
+        {
+            "file": "c4_0.bin",
+            "cx": 4,
+            "cz": 0,
+            "bytes": 81735,
+            "rawBytes": 475412,
+            "renders": 17,
+            "collisions": 17,
+            "quads": 7503
+        },
+        {
+            "file": "c6_-1.bin",
+            "cx": 6,
+            "cz": -1,
+            "bytes": 81109,
+            "rawBytes": 457132,
+            "renders": 19,
+            "collisions": 19,
+            "quads": 7154
+        },
+        {
+            "file": "c-1_4.bin",
+            "cx": -1,
+            "cz": 4,
+            "bytes": 80778,
+            "rawBytes": 266812,
+            "renders": 6,
+            "collisions": 6,
+            "quads": 4813
+        },
+        {
+            "file": "c3_4.bin",
+            "cx": 3,
+            "cz": 4,
+            "bytes": 80233,
+            "rawBytes": 430284,
+            "renders": 21,
+            "collisions": 21,
+            "quads": 6646
+        },
+        {
+            "file": "c-4_1.bin",
+            "cx": -4,
+            "cz": 1,
+            "bytes": 80206,
+            "rawBytes": 275034,
+            "renders": 6,
+            "collisions": 6,
+            "quads": 4896
+        },
+        {
+            "file": "c6_0.bin",
+            "cx": 6,
+            "cz": 0,
+            "bytes": 79816,
+            "rawBytes": 386648,
+            "renders": 17,
+            "collisions": 17,
+            "quads": 6092
+        },
+        {
+            "file": "c5_0.bin",
+            "cx": 5,
+            "cz": 0,
+            "bytes": 79365,
+            "rawBytes": 441064,
+            "renders": 16,
+            "collisions": 16,
+            "quads": 6897
+        },
+        {
+            "file": "c4_5.bin",
+            "cx": 4,
+            "cz": 5,
+            "bytes": 78820,
+            "rawBytes": 451150,
+            "renders": 18,
+            "collisions": 18,
+            "quads": 6971
+        },
+        {
+            "file": "c6_-5.bin",
+            "cx": 6,
+            "cz": -5,
+            "bytes": 77896,
+            "rawBytes": 296340,
+            "renders": 14,
+            "collisions": 14,
+            "quads": 5136
+        },
+        {
+            "file": "c3_12.bin",
+            "cx": 3,
+            "cz": 12,
+            "bytes": 77761,
+            "rawBytes": 413908,
+            "renders": 17,
+            "collisions": 17,
+            "quads": 6530
+        },
+        {
+            "file": "c3_6.bin",
+            "cx": 3,
+            "cz": 6,
+            "bytes": 75762,
+            "rawBytes": 444140,
+            "renders": 16,
+            "collisions": 16,
+            "quads": 6853
+        },
+        {
+            "file": "c6_-4.bin",
+            "cx": 6,
+            "cz": -4,
+            "bytes": 75742,
+            "rawBytes": 318752,
+            "renders": 12,
+            "collisions": 12,
+            "quads": 5697
+        },
+        {
+            "file": "c8_7.bin",
+            "cx": 8,
+            "cz": 7,
+            "bytes": 75410,
+            "rawBytes": 240016,
+            "renders": 8,
+            "collisions": 8,
+            "quads": 4282
+        },
+        {
+            "file": "c3_8.bin",
+            "cx": 3,
+            "cz": 8,
+            "bytes": 74286,
+            "rawBytes": 402192,
+            "renders": 16,
+            "collisions": 16,
+            "quads": 6221
+        },
+        {
+            "file": "c5_2.bin",
+            "cx": 5,
+            "cz": 2,
+            "bytes": 73036,
+            "rawBytes": 403862,
+            "renders": 16,
+            "collisions": 16,
+            "quads": 6241
+        },
+        {
+            "file": "c6_4.bin",
+            "cx": 6,
+            "cz": 4,
+            "bytes": 71480,
+            "rawBytes": 365966,
+            "renders": 16,
+            "collisions": 16,
+            "quads": 5725
+        },
+        {
+            "file": "c4_4.bin",
+            "cx": 4,
+            "cz": 4,
+            "bytes": 71082,
+            "rawBytes": 410344,
+            "renders": 16,
+            "collisions": 16,
+            "quads": 6372
+        },
+        {
+            "file": "c6_3.bin",
+            "cx": 6,
+            "cz": 3,
+            "bytes": 70442,
+            "rawBytes": 389508,
+            "renders": 16,
+            "collisions": 16,
+            "quads": 6017
+        },
+        {
+            "file": "c3_2.bin",
+            "cx": 3,
+            "cz": 2,
+            "bytes": 69938,
+            "rawBytes": 404922,
+            "renders": 16,
+            "collisions": 16,
+            "quads": 6245
+        },
+        {
+            "file": "c-6_1.bin",
+            "cx": -6,
+            "cz": 1,
+            "bytes": 69833,
+            "rawBytes": 228032,
+            "renders": 6,
+            "collisions": 6,
+            "quads": 4129
+        },
+        {
+            "file": "c3_15.bin",
+            "cx": 3,
+            "cz": 15,
+            "bytes": 69451,
+            "rawBytes": 231366,
+            "renders": 8,
+            "collisions": 8,
+            "quads": 4222
+        },
+        {
+            "file": "c8_4.bin",
+            "cx": 8,
+            "cz": 4,
+            "bytes": 69240,
+            "rawBytes": 235102,
+            "renders": 7,
+            "collisions": 7,
+            "quads": 4323
+        },
+        {
+            "file": "c-7_3.bin",
+            "cx": -7,
+            "cz": 3,
+            "bytes": 69211,
+            "rawBytes": 239710,
+            "renders": 5,
+            "collisions": 5,
+            "quads": 4391
+        },
+        {
+            "file": "c8_2.bin",
+            "cx": 8,
+            "cz": 2,
+            "bytes": 68712,
+            "rawBytes": 226590,
+            "renders": 5,
+            "collisions": 5,
+            "quads": 3976
+        },
+        {
+            "file": "c4_6.bin",
+            "cx": 4,
+            "cz": 6,
+            "bytes": 68551,
+            "rawBytes": 373328,
+            "renders": 19,
+            "collisions": 19,
+            "quads": 5797
+        },
+        {
+            "file": "c4_11.bin",
+            "cx": 4,
+            "cz": 11,
+            "bytes": 66233,
+            "rawBytes": 372336,
+            "renders": 16,
+            "collisions": 16,
+            "quads": 5712
+        },
+        {
+            "file": "c4_7.bin",
+            "cx": 4,
+            "cz": 7,
+            "bytes": 66023,
+            "rawBytes": 354950,
+            "renders": 17,
+            "collisions": 17,
+            "quads": 5455
+        },
+        {
+            "file": "c-6_0.bin",
+            "cx": -6,
+            "cz": 0,
+            "bytes": 63605,
+            "rawBytes": 211100,
+            "renders": 4,
+            "collisions": 4,
+            "quads": 3795
+        },
+        {
+            "file": "c4_2.bin",
+            "cx": 4,
+            "cz": 2,
+            "bytes": 63264,
+            "rawBytes": 362154,
+            "renders": 16,
+            "collisions": 16,
+            "quads": 5558
+        },
+        {
+            "file": "c3_7.bin",
+            "cx": 3,
+            "cz": 7,
+            "bytes": 61697,
+            "rawBytes": 338940,
+            "renders": 17,
+            "collisions": 17,
+            "quads": 5237
+        },
+        {
+            "file": "c5_4.bin",
+            "cx": 5,
+            "cz": 4,
+            "bytes": 61593,
+            "rawBytes": 340358,
+            "renders": 16,
+            "collisions": 16,
+            "quads": 5220
+        },
+        {
+            "file": "c4_10.bin",
+            "cx": 4,
+            "cz": 10,
+            "bytes": 61166,
+            "rawBytes": 330278,
+            "renders": 16,
+            "collisions": 16,
+            "quads": 5066
+        },
+        {
+            "file": "c7_5.bin",
+            "cx": 7,
+            "cz": 5,
+            "bytes": 60302,
+            "rawBytes": 243500,
+            "renders": 8,
+            "collisions": 8,
+            "quads": 4668
+        },
+        {
+            "file": "c5_11.bin",
+            "cx": 5,
+            "cz": 11,
+            "bytes": 58204,
+            "rawBytes": 252566,
+            "renders": 10,
+            "collisions": 10,
+            "quads": 4150
+        },
+        {
+            "file": "c-5_-6.bin",
+            "cx": -5,
+            "cz": -6,
+            "bytes": 57376,
+            "rawBytes": 195140,
+            "renders": 3,
+            "collisions": 3,
+            "quads": 3421
+        },
+        {
+            "file": "c5_1.bin",
+            "cx": 5,
+            "cz": 1,
+            "bytes": 55054,
+            "rawBytes": 305012,
+            "renders": 16,
+            "collisions": 16,
+            "quads": 4670
+        },
+        {
+            "file": "c6_5.bin",
+            "cx": 6,
+            "cz": 5,
+            "bytes": 54708,
+            "rawBytes": 301078,
+            "renders": 16,
+            "collisions": 16,
+            "quads": 4670
+        },
+        {
+            "file": "c2_13.bin",
+            "cx": 2,
+            "cz": 13,
+            "bytes": 54067,
+            "rawBytes": 223186,
+            "renders": 9,
+            "collisions": 9,
+            "quads": 3674
+        },
+        {
+            "file": "c5_3.bin",
+            "cx": 5,
+            "cz": 3,
+            "bytes": 53992,
+            "rawBytes": 310460,
+            "renders": 16,
+            "collisions": 16,
+            "quads": 4772
+        },
+        {
+            "file": "c2_9.bin",
+            "cx": 2,
+            "cz": 9,
+            "bytes": 52273,
+            "rawBytes": 270188,
+            "renders": 12,
+            "collisions": 12,
+            "quads": 4237
+        },
+        {
+            "file": "c3_1.bin",
+            "cx": 3,
+            "cz": 1,
+            "bytes": 48985,
+            "rawBytes": 267750,
+            "renders": 16,
+            "collisions": 16,
+            "quads": 4135
+        },
+        {
+            "file": "c2_8.bin",
+            "cx": 2,
+            "cz": 8,
+            "bytes": 47963,
+            "rawBytes": 248354,
+            "renders": 16,
+            "collisions": 16,
+            "quads": 3821
+        },
+        {
+            "file": "c7_4.bin",
+            "cx": 7,
+            "cz": 4,
+            "bytes": 46042,
+            "rawBytes": 179928,
+            "renders": 7,
+            "collisions": 7,
+            "quads": 3297
+        },
+        {
+            "file": "c6_6.bin",
+            "cx": 6,
+            "cz": 6,
+            "bytes": 46016,
+            "rawBytes": 238710,
+            "renders": 17,
+            "collisions": 17,
+            "quads": 3714
+        },
+        {
+            "file": "c4_12.bin",
+            "cx": 4,
+            "cz": 12,
+            "bytes": 45764,
+            "rawBytes": 250774,
+            "renders": 16,
+            "collisions": 16,
+            "quads": 3825
+        },
+        {
+            "file": "c-5_-5.bin",
+            "cx": -5,
+            "cz": -5,
+            "bytes": 45239,
+            "rawBytes": 147034,
+            "renders": 4,
+            "collisions": 4,
+            "quads": 2700
+        },
+        {
+            "file": "c7_-1.bin",
+            "cx": 7,
+            "cz": -1,
+            "bytes": 44519,
+            "rawBytes": 216036,
+            "renders": 14,
+            "collisions": 14,
+            "quads": 3493
+        },
+        {
+            "file": "c5_12.bin",
+            "cx": 5,
+            "cz": 12,
+            "bytes": 43944,
+            "rawBytes": 191422,
+            "renders": 9,
+            "collisions": 9,
+            "quads": 3095
+        },
+        {
+            "file": "c9_4.bin",
+            "cx": 9,
+            "cz": 4,
+            "bytes": 42537,
+            "rawBytes": 136128,
+            "renders": 4,
+            "collisions": 4,
+            "quads": 2367
+        },
+        {
+            "file": "c1_5.bin",
+            "cx": 1,
+            "cz": 5,
+            "bytes": 42478,
+            "rawBytes": 211562,
+            "renders": 8,
+            "collisions": 8,
+            "quads": 3351
+        },
+        {
+            "file": "c8_6.bin",
+            "cx": 8,
+            "cz": 6,
+            "bytes": 40264,
+            "rawBytes": 131316,
+            "renders": 4,
+            "collisions": 4,
+            "quads": 2244
+        },
+        {
+            "file": "c4_1.bin",
+            "cx": 4,
+            "cz": 1,
+            "bytes": 39564,
+            "rawBytes": 207620,
+            "renders": 16,
+            "collisions": 16,
+            "quads": 3167
+        },
+        {
+            "file": "c-4_4.bin",
+            "cx": -4,
+            "cz": 4,
+            "bytes": 38691,
+            "rawBytes": 132302,
+            "renders": 3,
+            "collisions": 3,
+            "quads": 2317
+        },
+        {
+            "file": "c8_3.bin",
+            "cx": 8,
+            "cz": 3,
+            "bytes": 37795,
+            "rawBytes": 121556,
+            "renders": 4,
+            "collisions": 4,
+            "quads": 2151
+        },
+        {
+            "file": "c6_7.bin",
+            "cx": 6,
+            "cz": 7,
+            "bytes": 36437,
+            "rawBytes": 186942,
+            "renders": 14,
+            "collisions": 14,
+            "quads": 2923
+        },
+        {
+            "file": "c-7_2.bin",
+            "cx": -7,
+            "cz": 2,
+            "bytes": 35058,
+            "rawBytes": 116046,
+            "renders": 5,
+            "collisions": 5,
+            "quads": 1990
+        },
+        {
+            "file": "c7_9.bin",
+            "cx": 7,
+            "cz": 9,
+            "bytes": 34589,
+            "rawBytes": 119750,
+            "renders": 4,
+            "collisions": 4,
+            "quads": 2098
+        },
+        {
+            "file": "c7_2.bin",
+            "cx": 7,
+            "cz": 2,
+            "bytes": 30239,
+            "rawBytes": 146652,
+            "renders": 6,
+            "collisions": 6,
+            "quads": 2391
+        },
+        {
+            "file": "c5_9.bin",
+            "cx": 5,
+            "cz": 9,
+            "bytes": 26469,
+            "rawBytes": 143624,
+            "renders": 5,
+            "collisions": 5,
+            "quads": 2239
+        },
+        {
+            "file": "c2_12.bin",
+            "cx": 2,
+            "cz": 12,
+            "bytes": 26059,
+            "rawBytes": 141924,
+            "renders": 6,
+            "collisions": 6,
+            "quads": 2237
+        },
+        {
+            "file": "c6_8.bin",
+            "cx": 6,
+            "cz": 8,
+            "bytes": 25263,
+            "rawBytes": 135972,
+            "renders": 8,
+            "collisions": 8,
+            "quads": 2146
+        },
+        {
+            "file": "c2_10.bin",
+            "cx": 2,
+            "cz": 10,
+            "bytes": 21011,
+            "rawBytes": 112190,
+            "renders": 7,
+            "collisions": 7,
+            "quads": 1768
+        },
+        {
+            "file": "c1_15.bin",
+            "cx": 1,
+            "cz": 15,
+            "bytes": 20782,
+            "rawBytes": 66012,
+            "renders": 2,
+            "collisions": 2,
+            "quads": 1169
+        },
+        {
+            "file": "c9_3.bin",
+            "cx": 9,
+            "cz": 3,
+            "bytes": 20324,
+            "rawBytes": 61824,
+            "renders": 2,
+            "collisions": 2,
+            "quads": 1083
+        },
+        {
+            "file": "c6_-6.bin",
+            "cx": 6,
+            "cz": -6,
+            "bytes": 20099,
+            "rawBytes": 79504,
+            "renders": 9,
+            "collisions": 9,
+            "quads": 1291
+        },
+        {
+            "file": "c5_13.bin",
+            "cx": 5,
+            "cz": 13,
+            "bytes": 20074,
+            "rawBytes": 104572,
+            "renders": 7,
+            "collisions": 7,
+            "quads": 1652
+        },
+        {
+            "file": "c9_2.bin",
+            "cx": 9,
+            "cz": 2,
+            "bytes": 19125,
+            "rawBytes": 62744,
+            "renders": 2,
+            "collisions": 2,
+            "quads": 1128
+        },
+        {
+            "file": "c6_11.bin",
+            "cx": 6,
+            "cz": 11,
+            "bytes": 19115,
+            "rawBytes": 60746,
+            "renders": 1,
+            "collisions": 1,
+            "quads": 1066
+        },
+        {
+            "file": "c-7_1.bin",
+            "cx": -7,
+            "cz": 1,
+            "bytes": 18668,
+            "rawBytes": 58884,
+            "renders": 1,
+            "collisions": 1,
+            "quads": 1024
+        },
+        {
+            "file": "c-7_4.bin",
+            "cx": -7,
+            "cz": 4,
+            "bytes": 16964,
+            "rawBytes": 53390,
+            "renders": 1,
+            "collisions": 1,
+            "quads": 952
+        },
+        {
+            "file": "c9_6.bin",
+            "cx": 9,
+            "cz": 6,
+            "bytes": 15532,
+            "rawBytes": 51804,
+            "renders": 1,
+            "collisions": 1,
+            "quads": 933
+        },
+        {
+            "file": "c8_9.bin",
+            "cx": 8,
+            "cz": 9,
+            "bytes": 12784,
+            "rawBytes": 42396,
+            "renders": 2,
+            "collisions": 2,
+            "quads": 741
+        },
+        {
+            "file": "c-3_-5.bin",
+            "cx": -3,
+            "cz": -5,
+            "bytes": 12402,
+            "rawBytes": 40234,
+            "renders": 2,
+            "collisions": 2,
+            "quads": 706
+        },
+        {
+            "file": "c7_6.bin",
+            "cx": 7,
+            "cz": 6,
+            "bytes": 11688,
+            "rawBytes": 38114,
+            "renders": 1,
+            "collisions": 1,
+            "quads": 683
+        },
+        {
+            "file": "c0_-6.bin",
+            "cx": 0,
+            "cz": -6,
+            "bytes": 11117,
+            "rawBytes": 59312,
+            "renders": 3,
+            "collisions": 3,
+            "quads": 950
+        },
+        {
+            "file": "c9_8.bin",
+            "cx": 9,
+            "cz": 8,
+            "bytes": 9487,
+            "rawBytes": 29074,
+            "renders": 1,
+            "collisions": 1,
+            "quads": 481
+        },
+        {
+            "file": "c9_7.bin",
+            "cx": 9,
+            "cz": 7,
+            "bytes": 8746,
+            "rawBytes": 28270,
+            "renders": 1,
+            "collisions": 1,
+            "quads": 473
+        },
+        {
+            "file": "c0_-7.bin",
+            "cx": 0,
+            "cz": -7,
+            "bytes": 7663,
+            "rawBytes": 24536,
+            "renders": 1,
+            "collisions": 1,
+            "quads": 440
+        },
+        {
+            "file": "c5_10.bin",
+            "cx": 5,
+            "cz": 10,
+            "bytes": 7263,
+            "rawBytes": 38632,
+            "renders": 4,
+            "collisions": 4,
+            "quads": 614
+        },
+        {
+            "file": "c-6_-6.bin",
+            "cx": -6,
+            "cz": -6,
+            "bytes": 5549,
+            "rawBytes": 18116,
+            "renders": 1,
+            "collisions": 1,
+            "quads": 327
+        },
+        {
+            "file": "c2_11.bin",
+            "cx": 2,
+            "cz": 11,
+            "bytes": 3953,
+            "rawBytes": 20072,
+            "renders": 3,
+            "collisions": 3,
+            "quads": 319
+        },
+        {
+            "file": "c2_14.bin",
+            "cx": 2,
+            "cz": 14,
+            "bytes": 3719,
+            "rawBytes": 18362,
+            "renders": 2,
+            "collisions": 2,
+            "quads": 297
+        },
+        {
+            "file": "c5_14.bin",
+            "cx": 5,
+            "cz": 14,
+            "bytes": 727,
+            "rawBytes": 2544,
+            "renders": 1,
+            "collisions": 1,
+            "quads": 36
+        }
+    ]
+}
